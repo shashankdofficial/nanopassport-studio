@@ -1,0 +1,5 @@
+{
+  "name": "NanoPassport Studio",
+  "description": "A privacy-focused, AI-powered passport photo generator using Google's Nano Banana model architecture.",
+  "requestFramePermissions": []
+}
